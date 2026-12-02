@@ -1,0 +1,293 @@
+# ==========================================================
+# Austin Wall - Overseas AI Rules
+# 海外主流人工智能服务分流规则
+#
+# Categories:
+# 01. AI Chatbots & Search
+# 02. AI Coding & Development
+# 03. AI Model APIs & Inference
+# 04. AI Image Generation
+# 05. AI Video Generation
+# 06. AI Music & Audio
+# 07. AI Voice & Speech
+#
+# Scope: Overseas AI services only
+# Excludes: Mainland China AI services
+# ==========================================================
+
+
+# ==========================================================
+# 01. AI CHATBOTS & SEARCH
+# AI 对话助手 / 搜索引擎
+# ==========================================================
+
+# OpenAI - ChatGPT / GPT / Sora
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+DOMAIN-SUFFIX,sora.com
+DOMAIN,chatgpt.livekit.cloud
+
+# Anthropic - Claude
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claudeusercontent.com
+
+# Google - Gemini / AI Studio / NotebookLM
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,aiplatform.googleapis.com
+DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+DOMAIN-SUFFIX,notebooklm-pa.googleapis.com
+DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,jules.google
+DOMAIN-SUFFIX,labs.google
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+
+# Microsoft - Copilot
+DOMAIN-SUFFIX,copilot.microsoft.com
+
+# xAI - Grok
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN,grok.x.com
+
+# Groq - AI Inference / LLM API
+DOMAIN-SUFFIX,groq.com
+
+# Perplexity - AI Search
+DOMAIN-SUFFIX,perplexity.ai
+
+# Meta - Meta AI
+DOMAIN-SUFFIX,meta.ai
+
+# Poe - Multi-model AI Chat
+DOMAIN-SUFFIX,poe.com
+
+# Character.AI - AI Characters
+DOMAIN-SUFFIX,character.ai
+
+# Phind - AI Search for Developers
+DOMAIN-SUFFIX,phind.com
+
+# DuckDuckGo AI Chat
+DOMAIN-SUFFIX,duck.ai
+
+# Pi - Inflection AI
+DOMAIN-SUFFIX,pi.ai
+
+# You.com - AI Search
+DOMAIN-SUFFIX,you.com
+
+
+# ==========================================================
+# 02. AI CODING & DEVELOPMENT
+# AI 编程助手 / AI 开发平台
+# ==========================================================
+
+# Cursor - AI Code Editor
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursorapi.com
+
+# Windsurf / Codeium - AI Code Editor
+DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,windsurf.ai
+DOMAIN-SUFFIX,codeium.com
+
+# GitHub Copilot - AI Coding
+DOMAIN-SUFFIX,githubcopilot.com
+
+# Devin / Cognition - AI Software Engineer
+DOMAIN-SUFFIX,devin.ai
+DOMAIN-SUFFIX,cognition.ai
+
+# Replit - AI Coding Platform
+DOMAIN-SUFFIX,replit.com
+
+# Bolt.new - AI Full-stack Development
+DOMAIN-SUFFIX,bolt.new
+
+# Lovable - AI App Builder
+DOMAIN-SUFFIX,lovable.dev
+
+# v0 - AI UI / Web Development
+DOMAIN-SUFFIX,v0.dev
+
+# OpenCode - AI Coding Agent
+DOMAIN-SUFFIX,opencode.ai
+
+# Continue - AI Coding Assistant
+DOMAIN-SUFFIX,continue.dev
+
+# Aider - AI Pair Programming
+DOMAIN-SUFFIX,aider.chat
+
+# Augment Code - AI Coding
+DOMAIN-SUFFIX,augmentcode.com
+
+# CodeRabbit - AI Code Review
+DOMAIN-SUFFIX,coderabbit.ai
+
+# JetBrains AI
+DOMAIN-SUFFIX,jetbrains.ai
+DOMAIN-SUFFIX,grazie.ai
+
+# Tabnine - AI Coding
+DOMAIN-SUFFIX,tabnine.com
+
+# Kiro - AI IDE
+DOMAIN-SUFFIX,kiro.dev
+
+
+# ==========================================================
+# 03. AI MODEL APIs & INFERENCE
+# 大模型 API / 推理服务
+# ==========================================================
+
+# OpenRouter - Multi-model API
+DOMAIN-SUFFIX,openrouter.ai
+
+# Together AI - Model Inference
+DOMAIN-SUFFIX,together.ai
+
+# Fireworks AI - Model Inference
+DOMAIN-SUFFIX,fireworks.ai
+
+# Cerebras - AI Inference
+DOMAIN-SUFFIX,cerebras.ai
+
+# DeepInfra - Model API
+DOMAIN-SUFFIX,deepinfra.com
+
+# Mistral AI - Le Chat / API
+DOMAIN-SUFFIX,mistral.ai
+
+# Cohere - Enterprise AI / API
+DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,cohere.ai
+
+
+# ==========================================================
+# 04. AI IMAGE GENERATION
+# AI 图片生成 / 设计
+# ==========================================================
+
+# Midjourney
+DOMAIN-SUFFIX,midjourney.com
+
+# Ideogram
+DOMAIN-SUFFIX,ideogram.ai
+
+# Leonardo AI
+DOMAIN-SUFFIX,leonardo.ai
+
+# Recraft
+DOMAIN-SUFFIX,recraft.ai
+
+# Krea AI
+DOMAIN-SUFFIX,krea.ai
+
+# Black Forest Labs - FLUX
+DOMAIN-SUFFIX,blackforestlabs.ai
+
+# Stability AI
+DOMAIN-SUFFIX,stability.ai
+
+# Clipdrop
+DOMAIN-SUFFIX,clipdrop.co
+
+# Getimg AI
+DOMAIN-SUFFIX,getimg.ai
+
+
+# ==========================================================
+# 05. AI VIDEO GENERATION
+# AI 视频生成 / 视频编辑
+# ==========================================================
+
+# Runway
+DOMAIN-SUFFIX,runway.com
+DOMAIN-SUFFIX,runwayml.com
+
+# Luma AI - Dream Machine
+DOMAIN-SUFFIX,lumalabs.ai
+
+# Pika
+DOMAIN-SUFFIX,pika.art
+
+# Sora
+DOMAIN-SUFFIX,sora.com
+
+# HeyGen - AI Avatar / Video
+DOMAIN-SUFFIX,heygen.com
+
+# Synthesia - AI Video
+DOMAIN-SUFFIX,synthesia.io
+
+# D-ID - AI Avatar
+DOMAIN-SUFFIX,d-id.com
+
+# Descript - AI Video / Audio Editing
+DOMAIN-SUFFIX,descript.com
+
+# Captions - AI Video Editing
+DOMAIN-SUFFIX,captions.ai
+
+# OpusClip - AI Video Clipping
+DOMAIN-SUFFIX,opus.pro
+
+
+# ==========================================================
+# 06. AI MUSIC & AUDIO
+# AI 音乐生成 / 音频创作
+# ==========================================================
+
+# Suno - AI Music
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,suno.ai
+
+# Udio - AI Music
+DOMAIN-SUFFIX,udio.com
+
+
+# ==========================================================
+# 07. AI VOICE & SPEECH
+# AI 语音生成 / 配音
+# ==========================================================
+
+# ElevenLabs
+DOMAIN-SUFFIX,elevenlabs.io
+
+# PlayHT
+DOMAIN-SUFFIX,play.ht
+
+# Resemble AI
+DOMAIN-SUFFIX,resemble.ai
+
+# Cartesia AI
+DOMAIN-SUFFIX,cartesia.ai
+
+
+# ==========================================================
+# END OF OVERSEAS AI RULES
+# ==========================================================

@@ -1,0 +1,40 @@
+# 以下规则必须走代理
+
+# ==========================================================
+# Talkatone
+# 美国虚拟号码 / VoIP 电话 / 短信
+# 策略：美国节点
+# ==========================================================
+
+# Talkatone 核心服务
+DOMAIN-SUFFIX,talkatone.com
+DOMAIN-SUFFIX,tktn.at
+DOMAIN-SUFFIX,tktn.be
+DOMAIN-SUFFIX,vm.talkatone.com
+
+# Talkatone 第三方服务依赖
+DOMAIN-SUFFIX,agkn.com
+DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,crashlytics.com
+DOMAIN-SUFFIX,inmobi.com
+DOMAIN-SUFFIX,inner-active.mobi
+DOMAIN-SUFFIX,ip-api.com
+DOMAIN-SUFFIX,kochava.com
+DOMAIN-SUFFIX,mobilefuse.com
+
+# Talkatone 服务 IP 网段
+IP-CIDR,205.164.56.0/24,no-resolve
+IP-CIDR,216.172.154.0/24,no-resolve
+IP-CIDR,50.117.27.0/24,no-resolve
+IP-CIDR,63.251.124.0/24,no-resolve
+IP-CIDR,69.46.75.0/24,no-resolve
+
+# outdoor gearlab
+DOMAIN-SUFFIX,gearlab.com
+DOMAIN-SUFFIX,outdoorgearlab.com
+DOMAIN-KEYWORD,outdoorgearlab
+DOMAIN-KEYWORD,gearlab
+
+# rei.com
+DOMAIN-SUFFIX,rei.com
+
