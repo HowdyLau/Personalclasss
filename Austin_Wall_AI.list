@@ -41,6 +41,9 @@ DOMAIN-SUFFIX,claudemcpclient.com
 DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudeusercontent.com
 
+# Muse
+DOMAIN-SUFFIX,muse.ai
+
 # Google - Gemini / AI Studio / NotebookLM
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,bard.google.com
