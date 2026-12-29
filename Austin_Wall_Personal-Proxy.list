@@ -15,7 +15,6 @@ DOMAIN-SUFFIX,cloudflare-dns.com
 DOMAIN-SUFFIX,doh.dns.sb
 DOMAIN-SUFFIX,doh.opendns.com
 DOMAIN-SUFFIX,hk-hkg.doh.sb
-DOMAIN-SUFFIX,languagereactor.com
 
 #jichang
 DOMAIN-SUFFIX,5.6bcloud.top
